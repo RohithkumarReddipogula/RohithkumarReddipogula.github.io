@@ -610,6 +610,24 @@ footer p { font-family: var(--mono); font-size: 12px; color: var(--dim); }
 
     <div class="cards">
 
+      <article class="card wide reveal" id="p-agentops" data-kb>
+        <div class="card-head"><h3 class="card-title"><a href="https://agent-ops-console-production.up.railway.app" target="_blank" rel="noopener">Agent Ops Console</a></h3><span class="badge b-live">LIVE</span></div>
+        <p class="desc">A control plane for AI agents in production. It shows a spend budget for each agent, a trace of every call with cost, latency and serving provider, how every call ended, quality drift over the last 14 days, alerts when spend or quality crosses a threshold, and a human review queue for escalations.</p>
+        <div class="metric">Live demo runs on synthetic data · reads from Langfuse · swappable data source</div>
+        <ul class="stack"><li>Next.js</li><li>TypeScript</li><li>Tailwind</li><li>Langfuse</li><li>Railway</li></ul>
+        <details class="how"><summary>How it works</summary>
+          <ol class="flow">
+            <li>Traced agents send their calls to Langfuse</li>
+            <li class="hl">The console reads through one data source interface, so it can point at any traced agent</li>
+            <li>Each call is broken into steps with cost, latency and serving provider</li>
+            <li>Daily budgets per agent and a 14-day view of how calls ended</li>
+            <li class="hl">Alerts when spend or quality crosses a threshold</li>
+            <li>Escalated calls go to a review queue, where a person approves or corrects them</li>
+          </ol>
+        </details>
+        <div class="links"><a href="https://agent-ops-console-production.up.railway.app" target="_blank" rel="noopener">Live Demo (synthetic data) →</a><a href="https://github.com/RohithkumarReddipogula/agent-ops-console" target="_blank" rel="noopener">GitHub →</a></div>
+      </article>
+
       <article class="card wide reveal" id="p-praxis" data-kb>
         <div class="card-head"><h3 class="card-title"><a href="https://github.com/RohithkumarReddipogula/praxis-telefon" target="_blank" rel="noopener">Praxis-Telefon: German AI Phone Receptionist</a></h3></div>
         <p class="desc">A German-first voice agent that answers calls for a doctor's practice. It books, moves and cancels appointments, answers practice questions and takes messages, and switches to English when the caller does. It runs on LiveKit Cloud in Frankfurt.</p>
